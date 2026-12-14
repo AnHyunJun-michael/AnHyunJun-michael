@@ -1,60 +1,124 @@
-<!-- 상단 와이드 배너: 레포 내 assets/banner.png 업로드 후 경로 연결 권장 (권장 비율 4:1, 예: 1280x320) -->
+<!-- 1. 상단 배너 (높이가 크면 width="85%" 또는 width="700"으로 조절) -->
 <p align="center">
   <img src="./banner.gif" alt="Banner" width="100%" />
 </p>
 
-<!-- 커스텀 이미지가 아직 없다면 아래 capsule-render 주석을 해제해 임시로 사용하세요 -->
-<!--
+<!-- 2. 네온 블루 1줄 타이핑 (필요 없으면 이 <p> 블록 삭제) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:161B2E,100:262B44&height=140&text=Hyunjun%20An&fontColor=C9D1D9&fontSize=34&fontAlignY=48&desc=AI%20%26%20Computer%20Vision%20Engineer&descAlignY=70&descSize=14" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=680&height=40&lines=Hi%2C+I'm+YOUR_NAME;Role+or+Short+Tagline" alt="Typing SVG" />
 </p>
--->
 
-### Hyunjun An
+<!-- Tokyo Night 그라데이션 구분선 -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=3" width="100%" />
+</p>
 
-Building practical **Computer Vision**, **MLOps**, and **Applied AI** pipelines—from raw data automation to deployable systems.  
-Interested in bridging AI with environmental/spatial data, audio signal processing, and end-to-end engineering.
+<!-- 3. IDE 스타일 프로필 블록 -->
+```yaml
+profile:
+  name: "YOUR_NAME"
+  role: "AI / Computer Vision Engineer"
+  focus:
+    - "Domain 1"
+    - "Domain 2"
+  current: "현재 집중하고 있는 주제 한 줄"
+```
 
----
+<br />
 
-### Selected Projects
+<!-- 4. Featured Projects (2x2 Tokyo Night 카드) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/FEATURED_PROJECTS-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" />
+</p>
 
-| Project | Overview & Tech Stack | Role & Contribution |
+<p align="center">
+  <a href="https://github.com/YOUR_ID/sen1floods11-unet-sar">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_ID&repo=sen1floods11-unet-sar&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+  </a>
+  <a href="https://github.com/qisens/EasyMLOps-Gradio">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=qisens&repo=EasyMLOps-Gradio&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/snj0x03/PV-DP-HPPK">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=snj0x03&repo=PV-DP-HPPK&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+  </a>
+  <a href="https://github.com/snj0x03/PV-ML-HPPK">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=snj0x03&repo=PV-ML-HPPK&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+  </a>
+</p>
+
+<details>
+<summary><b>🔒 Private Projects & Contribution Details</b></summary>
+
+<br />
+
+| Project | Stack | Role & Highlights |
 | :--- | :--- | :--- |
-| **[BandSync AI](https://github.com/ORG_OR_USER/bandsync-ai)** | 밴드 합주 싱크 분석 웹 대시보드<br>`Python` `DSP/DTW` `FastAPI` `React` `Plotly` | DTW 및 Onset 미세 매칭 엔진 구현, FastAPI 백엔드·시각화 연동 |
-| **OptiGuard AI** `Private` · [Demo / Docs](./docs/optiguard.md) | 광학·시선·RF 기반 멀티모달 부정행위 탐지 프로토타입<br>`OpenCV` `MediaPipe` `FastAPI` `Python` | 멀티모달 퓨전 아키텍처 설계, 백엔드 API 및 탐지 모듈 통합 |
-| **[EasyMLOps & Defect Pipeline](https://github.com/ORG_OR_USER/easy-mlops)** | Human-in-the-Loop 학습·모니터링 및 프린터 부품·결함 진단<br>`YOLO11n-seg` `YOLOv8` `Gradio` `Docker` | 프레임 추출·자동 라벨링 파이프라인(2.5만 프레임), 실시간 대시보드, Docker 패키징 |
-| **Aerial Stockpile Detection** `Private` | 항공영상 기반 적치물 탐지 및 공간정보 서비스 (산학연구)<br>`YOLO` `PostgreSQL/PostGIS` `GeoServer` | 학습·추론 워크플로우 구축, PostGIS 공간 DB 및 GeoServer 배포 관리 |
+| **Private Project 1** `Private` | `Stack A` `Stack B` | 핵심 구현 및 정량 성과 |
+| **Private Project 2** `Private` | `Stack C` `Stack D` | 핵심 구현 및 아키텍처 요약 |
+| **Team Contributions** | `Public Repos` | [EasyMLOps Commits](https://github.com/qisens/EasyMLOps-Gradio/commits?author=YOUR_ID) · [PV-DP Commits](https://github.com/snj0x03/PV-DP-HPPK/commits?author=YOUR_ID) · [PV-ML Commits](https://github.com/snj0x03/PV-ML-HPPK/commits?author=YOUR_ID) |
 
----
+</details>
 
-### Tech Stack
+<br />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,fastapi,react,vite,postgres,docker,linux,git&theme=dark&perline=10" alt="Tech Stack" />
+<!-- 5. Tech Stack -->
+<p align="center">
+  <img src="https://img.shields.io/badge/TECH_STACK-1a1b26?style=for-the-badge&logo=visualstudiocode&logoColor=bb9af7" />
 </p>
 
-- **AI / Vision / Audio:** PyTorch, Ultralytics YOLO, OpenCV, MediaPipe, Albumentations, DSP/DTW
-- **Backend / Spatial / Infra:** FastAPI, PostgreSQL (PostGIS), GeoServer, Docker, Ubuntu Linux
-- **Interface & Workflow:** React (Vite), Gradio, Plotly
-
----
-
-### Activity
-
-<p align="left">
-  <a href="https://github.com/YOUR_ID">
-    <img src="https://github-readme-stats.vercel.app/api?username=YOUR_ID&show_icons=true&hide_title=true&bg_color=0D1117&title_color=A5B4FC&text_color=8B949E&icon_color=7AA2F7&border_color=21262D&count_private=true" height="145" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/YOUR_ID">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_ID&layout=compact&hide_title=true&bg_color=0D1117&title_color=A5B4FC&text_color=8B949E&border_color=21262D" height="145" alt="Top Languages" />
-  </a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,fastapi,react,postgres,docker,linux,git&theme=dark&perline=9" alt="Tech Stack" />
 </p>
 
----
+<details>
+<summary><b>📦 Detailed Stack by Category</b></summary>
 
-<p align="left">
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=8B949E" alt="Email" /></a>
-  <a href="https://blog.naver.com/YOUR_BLOG_ID"><img src="https://img.shields.io/badge/Blog-161B22?style=flat-square&logo=naver&logoColor=8B949E" alt="Blog" /></a>
-  <a href="https://github.com/YOUR_ID"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=8B949E" alt="GitHub" /></a>
+<br />
+
+* **Category 1:** Item A, Item B
+* **Category 2:** Item C, Item D
+* **Category 3:** Item E, Item F
+
+</details>
+
+<br />
+
+<!-- 6. Activity Dashboard (풀와이드 그래프 + 통계/스트릭) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/ACTIVITY_DASHBOARD-1a1b26?style=for-the-badge&logo=chartdotjs&logoColor=7dcfff" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_ID&bg_color=1a1b26&color=a9b1d6&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&title_color=7aa2f7&border_color=414868&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_ID&theme=tokyonight&show_icons=true&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=YOUR_ID&theme=tokyonight&background=1A1B26&border=414868&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF" alt="GitHub Streak" />
+</p>
+
+<details>
+<summary><b>📊 Top Languages</b></summary>
+
+<br />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_ID&theme=tokyonight&layout=compact&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" />
+</p>
+
+</details>
+
+<br />
+
+<!-- 7. Contact + 하단 웨이브 푸터 -->
+<p align="center">
+  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
+  <a href="https://github.com/YOUR_ID"><img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:414868,100:7aa2f7&height=85&section=footer" width="100%" />
 </p>
