@@ -96,10 +96,9 @@ profile:
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AnHyunJun-michael&theme=tokyonight&show_icons=true&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=AnHyunJun-michael&theme=tokyonight&background=1A1B26&border=414868&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AnHyunJun-michael&theme=tokyonight&show_icons=true&bg_color=1a1b26&hide_border=true&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6&count_private=true&card_width=495" width="48.5%" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=AnHyunJun-michael&theme=tokyonight&background=1A1B26&hide_border=true&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF" width="48.5%" alt="GitHub Streak" />
 </p>
-
 <details>
 <summary><b>📊 Top Languages</b></summary>
 
