@@ -1,6 +1,6 @@
 <!-- 1. 상단 배너 (높이가 크면 width="85%" 또는 width="700"으로 조절) -->
 <p align="center">
-  <img src="./banner.gif" alt="Banner" width="100%" />
+  <img src="./banner.gif" alt="Banner" width="100%" height="70%" />
 </p>
 
 <!-- 2. 네온 블루 1줄 타이핑 (필요 없으면 이 <p> 블록 삭제) -->
