@@ -5,7 +5,7 @@
 
 <!-- 2. 네온 블루 1줄 타이핑 (필요 없으면 이 <p> 블록 삭제) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=680&height=40&lines=Hi%2C+I'm+YOUR_NAME;Role+or+Short+Tagline" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=680&height=40&lines=Hi%2C+I'm+Hyun+Jun+An;Human-in-the-loop+MLOps+for+Vision+Models" alt="Typing SVG" />
 </p>
 
 <!-- Tokyo Night 그라데이션 구분선 -->
@@ -16,12 +16,12 @@
 <!-- 3. IDE 스타일 프로필 블록 -->
 ```yaml
 profile:
-  name: "YOUR_NAME"
+  name: "Hyun Jun An"
   role: "AI / Computer Vision Engineer"
   focus:
-    - "Domain 1"
-    - "Domain 2"
-  current: "현재 집중하고 있는 주제 한 줄"
+    - "Human-in-the-loop MLOps for vision models"
+    - "Segmentation for industrial and remote sensing imagery"
+  current: "Writing a journal paper on a relabel-and-retrain workflow for YOLO segmentation"
 ```
 
 <br />
@@ -56,9 +56,10 @@ profile:
 
 | Project | Stack | Role & Highlights |
 | :--- | :--- | :--- |
-| **Private Project 1** `Private` | `Stack A` `Stack B` | 핵심 구현 및 정량 성과 |
-| **Private Project 2** `Private` | `Stack C` `Stack D` | 핵심 구현 및 아키텍처 요약 |
-| **Team Contributions** | `Public Repos` | [EasyMLOps Commits](https://github.com/qisens/EasyMLOps-Gradio/commits?author=AnHyunJun-michael) · [PV-DP Commits](https://github.com/snj0x03/PV-DP-HPPK/commits?author=AnHyunJun-michael) · [PV-ML Commits](https://github.com/snj0x03/PV-ML-HPPK/commits?author=AnHyunJun-michael) |
+| **BandSync_AI** `Private` | `TypeScript` `React` `FastAPI` | AI-based analysis of timing synchronization in band ensembles. Team project for the AI·SW Creative Convergence Contest |
+| **OptiGuard_AI** `Private` | `Python` | Detection of cheating with AI smart glasses in exams. Team project |
+| **MotionFit_server** `Private` | `Python` | Backend for an AI billiards stroke analysis and coaching platform |
+| **MotionFit_app** `Private` | `Dart` | Mobile client for the MotionFit platform |
 
 </details>
 
