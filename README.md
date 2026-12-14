@@ -79,9 +79,9 @@ profile:
 
 <br />
 
-* **Category 1:** Item A, Item B
-* **Category 2:** Item C, Item D
-* **Category 3:** Item E, Item F
+* **ML / Vision:** PyTorch, Ultralytics YOLO, RF-DETR, OpenCV
+* **MLOps / Backend:** Gradio, FastAPI, PostgreSQL, GeoServer, Docker
+* **Environment:** Ubuntu, Conda, Git, SSH / rsync
 
 </details>
 
