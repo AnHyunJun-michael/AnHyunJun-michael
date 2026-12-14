@@ -92,7 +92,7 @@ profile:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnHyunJun-michael&bg_color=1a1b26&color=a9b1d6&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&title_color=7aa2f7&border_color=414868&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnHyunJun-michael&theme=tokyonight" width="100%" alt="Contribution Graph" />
 </p>
 
 <p align="center">
