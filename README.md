@@ -32,8 +32,8 @@ profile:
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_ID/sen1floods11-unet-sar">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_ID&repo=sen1floods11-unet-sar&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+  <a href="https://github.com/AnHyunJun-michael/sen1floods11-unet-sar">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=AnHyunJun-michael&repo=sen1floods11-unet-sar&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
   </a>
   <a href="https://github.com/qisens/EasyMLOps-Gradio">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=qisens&repo=EasyMLOps-Gradio&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
@@ -58,7 +58,7 @@ profile:
 | :--- | :--- | :--- |
 | **Private Project 1** `Private` | `Stack A` `Stack B` | 핵심 구현 및 정량 성과 |
 | **Private Project 2** `Private` | `Stack C` `Stack D` | 핵심 구현 및 아키텍처 요약 |
-| **Team Contributions** | `Public Repos` | [EasyMLOps Commits](https://github.com/qisens/EasyMLOps-Gradio/commits?author=YOUR_ID) · [PV-DP Commits](https://github.com/snj0x03/PV-DP-HPPK/commits?author=YOUR_ID) · [PV-ML Commits](https://github.com/snj0x03/PV-ML-HPPK/commits?author=YOUR_ID) |
+| **Team Contributions** | `Public Repos` | [EasyMLOps Commits](https://github.com/qisens/EasyMLOps-Gradio/commits?author=AnHyunJun-michael) · [PV-DP Commits](https://github.com/snj0x03/PV-DP-HPPK/commits?author=AnHyunJun-michael) · [PV-ML Commits](https://github.com/snj0x03/PV-ML-HPPK/commits?author=AnHyunJun-michael) |
 
 </details>
 
@@ -92,12 +92,12 @@ profile:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_ID&bg_color=1a1b26&color=a9b1d6&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&title_color=7aa2f7&border_color=414868&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnHyunJun-michael&bg_color=1a1b26&color=a9b1d6&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&title_color=7aa2f7&border_color=414868&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_ID&theme=tokyonight&show_icons=true&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=YOUR_ID&theme=tokyonight&background=1A1B26&border=414868&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AnHyunJun-michael&theme=tokyonight&show_icons=true&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=AnHyunJun-michael&theme=tokyonight&background=1A1B26&border=414868&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF" alt="GitHub Streak" />
 </p>
 
 <details>
@@ -106,7 +106,7 @@ profile:
 <br />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_ID&theme=tokyonight&layout=compact&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnHyunJun-michael&theme=tokyonight&layout=compact&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" />
 </p>
 
 </details>
@@ -116,7 +116,7 @@ profile:
 <!-- 7. Contact + 하단 웨이브 푸터 -->
 <p align="center">
   <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
-  <a href="https://github.com/YOUR_ID"><img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7" alt="GitHub" /></a>
+  <a href="https://github.com/AnHyunJun-michael"><img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7" alt="GitHub" /></a>
 </p>
 
 <p align="center">
