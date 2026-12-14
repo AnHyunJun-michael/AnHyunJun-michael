@@ -106,7 +106,7 @@ profile:
 <br />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnHyunJun-michael&theme=tokyonight&layout=compact&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnHyunJun-michael&theme=tokyonight&layout=compact&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&text_color=a9b1d6&v=2" alt="Top Languages" />
 </p>
 
 </details>
