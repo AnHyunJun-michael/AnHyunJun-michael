@@ -1,6 +1,6 @@
 <!-- 상단 와이드 배너: 레포 내 assets/banner.png 업로드 후 경로 연결 권장 (권장 비율 4:1, 예: 1280x320) -->
 <p align="center">
-  <img src="./assets/banner.png" alt="banner" width="100%" />
+  <img src="./banner.gif" alt="Banner" width="100%" />
 </p>
 
 <!-- 커스텀 이미지가 아직 없다면 아래 capsule-render 주석을 해제해 임시로 사용하세요 -->
