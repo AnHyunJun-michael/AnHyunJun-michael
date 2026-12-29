@@ -1,124 +1,47 @@
-<!-- 1. 상단 배너 (높이가 크면 width="85%" 또는 width="700"으로 조절) -->
-<p align="center">
-  <img src="./banner.gif" alt="Banner" width="100%" height="70%" />
-</p>
+<img src="./banner.gif" alt="Pixel art of a student coding at a desk at night" width="100%" />
 
-<!-- 2. 네온 블루 1줄 타이핑 (필요 없으면 이 <p> 블록 삭제) -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=680&height=40&lines=Hi%2C+I'm+Hyun+Jun+An;Human-in-the-loop+MLOps+for+Vision+Models" alt="Typing SVG" />
-</p>
+# Hyun Jun An
 
-<!-- Tokyo Night 그라데이션 구분선 -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=3" width="100%" />
-</p>
+Undergraduate student in AI & Big Data at Woosong University, South Korea.
 
-<!-- 3. IDE 스타일 프로필 블록 -->
-```yaml
-profile:
-  name: "Hyun Jun An"
-  role: "AI / Computer Vision Engineer"
-  focus:
-    - "Human-in-the-loop MLOps for vision models"
-    - "Segmentation for industrial and remote sensing imagery"
-  current: "Writing a journal paper on a relabel-and-retrain workflow for YOLO segmentation"
-```
+I study how to keep industrial vision models accurate after deployment: find the weak predictions, relabel them, and retrain. I recently finished a journal manuscript on a relabel-and-retrain workflow for YOLO segmentation.
 
-<br />
+## Projects
 
-<!-- 4. Featured Projects (2x2 Tokyo Night 카드) -->
-<p align="center">
-  <img src="https://img.shields.io/badge/FEATURED_PROJECTS-1a1b26?style=for-the-badge&logo=github&logoColor=7aa2f7" />
-</p>
+### [EasyMLOps-Gradio](https://github.com/qisens/EasyMLOps-Gradio/tree/ahj)
 
-<p align="center">
-  <a href="https://github.com/AnHyunJun-michael/sen1floods11-unet-sar">
-    <img width="48%" src="./profile/pin-sen1floods11-unet-sar.svg" />
-  </a>
-  <a href="https://github.com/qisens/EasyMLOps-Gradio">
-    <img width="48%" src="./profile/pin-EasyMLOps-Gradio.svg" />
-  </a>
-</p>
+A browser tool that covers the YOLO workflow from labeling and training to inference and monitoring. It collects low-confidence predictions so they can be relabeled for the next training round. Industry-academia project with Qisens. My work is on the `ahj` branch.
 
-<p align="center">
-  <a href="https://github.com/snj0x03/PV-DP-HPPK">
-    <img width="48%" src="./profile/pin-PV-DP-HPPK.svg" />
-  </a>
-  <a href="https://github.com/snj0x03/PV-ML-HPPK">
-    <img width="48%" src="./profile/pin-PV-ML-HPPK.svg" />
-  </a>
-</p>
+### HP printer part recognition
 
-<details>
-<summary><b>🔒 Private Projects & Contribution Details</b></summary>
+Finds a printer part in a photo and returns its name and part number, across 40 HP LaserJet part classes. Capstone project with HP Printing Korea. I worked on the data pipeline and model training.
 
-<br />
+[Data pipeline](https://github.com/snj0x03/PV-DP-HPPK) · [Model and web app](https://github.com/snj0x03/PV-ML-HPPK)
 
-| Project | Stack | Role & Highlights |
-| :--- | :--- | :--- |
-| **BandSync_AI** `Private` | `TypeScript` `React` `FastAPI` | AI-based analysis of timing synchronization in band ensembles. Team project for the AI·SW Creative Convergence Contest |
-| **OptiGuard_AI** `Private` | `Python` | Detection of cheating with AI smart glasses in exams. Team project |
-| **MotionFit_server** `Private` | `Python` | Backend for an AI billiards stroke analysis and coaching platform |
-| **MotionFit_app** `Private` | `Dart` | Mobile client for the MotionFit platform |
+### [Flood segmentation from radar satellite images](https://github.com/AnHyunJun-michael/sen1floods11-unet-sar)
 
-</details>
+U-Net for marking flooded pixels in Sentinel-1 images, built on 446 hand-labeled scenes. IoU is 0.661 on the test set and 0.645 on a flood event in Bolivia that was held out of training (mean of 3 seeds). A practice project with a polarization ablation and an error analysis.
 
-<br />
+### Team projects in private repositories
 
-<!-- 5. Tech Stack -->
-<p align="center">
-  <img src="https://img.shields.io/badge/TECH_STACK-1a1b26?style=for-the-badge&logo=visualstudiocode&logoColor=bb9af7" />
-</p>
+- **MotionFit**: billiards stroke analysis and coaching from a single camera
+- **BandSync AI**: timing synchronization analysis for band ensembles
+- **OptiGuard AI**: detection of cheating with AI smart glasses in exams
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,fastapi,react,postgres,docker,linux,git&theme=dark&perline=9" alt="Tech Stack" />
-</p>
+## Tools
 
-<details>
-<summary><b>📦 Detailed Stack by Category</b></summary>
+- **Vision:** PyTorch, Ultralytics YOLO, RF-DETR, OpenCV
+- **MLOps and backend:** Gradio, FastAPI, PostgreSQL, GeoServer, Docker
+- **Frontend:** React
+- **Environment:** Linux, Conda, Git
 
-<br />
+## Activity
 
-* **ML / Vision:** PyTorch, Ultralytics YOLO, RF-DETR, OpenCV
-* **MLOps / Backend:** Gradio, FastAPI, PostgreSQL, GeoServer, Docker
-* **Environment:** Ubuntu, Conda, Git, SSH / rsync
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/activity-dark.svg" />
+  <img src="./profile/activity-light.svg" alt="GitHub contributions over the last year" width="100%" />
+</picture>
 
-</details>
+## Contact
 
-<br />
-
-<!-- 6. Activity Dashboard (풀와이드 그래프 + 통계/스트릭) -->
-<p align="center">
-  <img src="https://img.shields.io/badge/ACTIVITY_DASHBOARD-1a1b26?style=for-the-badge&logo=chartdotjs&logoColor=7dcfff" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnHyunJun-michael&theme=tokyonight" width="100%" alt="Contribution Graph" />
-</p>
-
-<p align="center">
-  <img src="./profile/stats.svg" width="48.5%" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=AnHyunJun-michael&theme=tokyonight&background=1A1B26&hide_border=true&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF" width="48.5%" alt="GitHub Streak" />
-</p>
-<details>
-<summary><b>📊 Top Languages</b></summary>
-
-<br />
-
-<p align="center">
-  <img src="./profile/top-langs.svg" alt="Top Languages" />
-</p>
-
-</details>
-
-<br />
-
-<!-- 7. Contact + 하단 웨이브 푸터 -->
-<p align="center">
-  <a href="mailto:michaelanbmw@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
-  <a href="https://github.com/AnHyunJun-michael"><img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7" alt="GitHub" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:414868,100:7aa2f7&height=85&section=footer" width="100%" />
-</p>
+[Portfolio](https://anhyunjun-michael.github.io/)
