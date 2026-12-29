@@ -44,4 +44,4 @@ I worked on the data pipeline and model training.
 
 ## Contact
 
-[Portfolio](https://anhyunjun-michael.github.io/)
+<a href="https://anhyunjun-michael.github.io/"><img src="./cards/portfolio.svg" width="49%" alt="Portfolio" /></a>
