@@ -115,7 +115,7 @@ profile:
 
 <!-- 7. Contact + 하단 웨이브 푸터 -->
 <p align="center">
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
+  <a href="mailto:michaelanbmw@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
   <a href="https://github.com/AnHyunJun-michael"><img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7" alt="GitHub" /></a>
 </p>
 
