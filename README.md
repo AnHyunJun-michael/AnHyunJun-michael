@@ -45,3 +45,4 @@ I worked on the data pipeline and model training.
 ## Contact
 
 <a href="https://anhyunjun-michael.github.io/"><img src="./cards/portfolio.svg" width="49%" alt="Portfolio" /></a>
+<a href="mailto:michaelanbmw@gmail.com"><img src="./cards/email.svg" width="49%" alt="Email" /></a>
