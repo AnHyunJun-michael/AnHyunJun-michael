@@ -31,8 +31,7 @@ jobs:
             python3 -c "import sys, xml.etree.ElementTree as E; s = open(sys.argv[1]).read(); E.fromstring(s); assert 'contributions in the last year' in s" "$RUNNER_TEMP/card.svg"
             mv "$RUNNER_TEMP/card.svg" "profile/$2"
           }
-          fetch github activity-light.svg
-          fetch github_dark activity-dark.svg
+          fetch tokyonight activity.svg
 
       - name: Commit cards
         run: |
