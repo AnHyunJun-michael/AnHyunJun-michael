@@ -4,7 +4,7 @@
 
 Undergraduate student in AI & Big Data at Woosong University, South Korea.
 
-I study how to keep industrial vision models accurate after deployment: find the weak predictions, relabel them, and retrain. I recently finished a journal manuscript on a relabel-and-retrain workflow for YOLO segmentation.
+I study how to keep industrial vision models accurate after deployment: find the weak predictions, relabel them, and retrain. My first-author paper on EasyMLOps, a human-in-the-loop MLOps framework for vision models, is under review at JICCE.
 
 ## Projects
 
