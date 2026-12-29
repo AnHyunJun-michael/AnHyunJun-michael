@@ -10,7 +10,7 @@ My first-author paper on EasyMLOps, a human-in-the-loop MLOps framework for visi
 
 ## Projects
 
-<a href="https://github.com/qisens/EasyMLOps-Gradio/tree/ahj"><img src="./cards/easymlops.svg" width="100%" alt="EasyMLOps-Gradio: YOLO labeling, training and monitoring in one browser tool. Weak predictions go back for relabeling. Industry-academia project with Qisens." /></a>
+<a href="https://github.com/qisens/EasyMLOps-Gradio/tree/ahj-feature-curation"><img src="./cards/easymlops.svg" width="100%" alt="EasyMLOps-Gradio: YOLO labeling, training and monitoring in one browser tool. Weak predictions go back for relabeling. Industry-academia project with Qisens." /></a>
 
 <a href="https://github.com/AnHyunJun-michael/sen1floods11-unet-sar"><img src="./cards/flood-sar.svg" width="100%" alt="Flood segmentation from radar: U-Net marks flooded pixels in Sentinel-1 images. IoU 0.661 on the test set and 0.645 on an unseen flood in Bolivia, mean of 3 seeds. Practice project." /></a>
 
