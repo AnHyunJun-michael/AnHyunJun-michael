@@ -4,19 +4,21 @@
 
 Undergraduate student in AI & Big Data at Woosong University, South Korea.
 
-I study how to keep industrial vision models accurate after deployment: find the weak predictions, relabel them, and retrain. My first-author paper on EasyMLOps, a human-in-the-loop MLOps framework for vision models, is under review at JICCE.
+I study human-in-the-loop learning for image segmentation: find where a model is weak, correct those labels, and retrain it. I started with industrial images and want to apply this to satellite data.
+
+My first-author paper on EasyMLOps, a human-in-the-loop MLOps framework for vision models, is under review at JICCE.
 
 ## Projects
 
 <a href="https://github.com/qisens/EasyMLOps-Gradio/tree/ahj"><img src="./cards/easymlops.svg" width="100%" alt="EasyMLOps-Gradio: YOLO labeling, training and monitoring in one browser tool. Weak predictions go back for relabeling. Industry-academia project with Qisens." /></a>
 
-<a href="https://github.com/snj0x03/PV-ML-HPPK"><img src="./cards/hp-parts.svg" width="100%" alt="HP printer part recognition: finds a printer part in a photo and returns its name and part number, across 40 part classes. Capstone with HP Printing Korea." /></a>
+<a href="https://github.com/AnHyunJun-michael/sen1floods11-unet-sar"><img src="./cards/flood-sar.svg" width="100%" alt="Flood segmentation from radar: U-Net marks flooded pixels in Sentinel-1 images. IoU 0.661 on the test set and 0.645 on an unseen flood in Bolivia, mean of 3 seeds. Practice project." /></a>
+
+<a href="https://github.com/snj0x03/PV-ML-HPPK"><img src="./cards/hp-parts.svg" width="100%" alt="Deep Part Interpreter: finds a printer part in a photo and returns its name and part number, across 40 part classes. Capstone with HP Printing Korea." /></a>
 
 <a href="https://github.com/snj0x03/PV-DP-HPPK"><img src="./cards/hp-data.svg" width="49%" alt="Data pipeline repository: PV-DP-HPPK" /></a> <a href="https://github.com/snj0x03/PV-ML-HPPK"><img src="./cards/hp-model.svg" width="49%" alt="Model and web app repository: PV-ML-HPPK" /></a>
 
 I worked on the data pipeline and model training.
-
-<a href="https://github.com/AnHyunJun-michael/sen1floods11-unet-sar"><img src="./cards/flood-sar.svg" width="100%" alt="Flood segmentation from radar: U-Net marks flooded pixels in Sentinel-1 images. IoU 0.661 on the test set and 0.645 on an unseen flood in Bolivia, mean of 3 seeds. Practice project." /></a>
 
 ### Team projects in private repositories
 

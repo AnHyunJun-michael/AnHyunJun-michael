@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="HP printer part recognition">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="Deep Part Interpreter">
 <rect x=".5" y=".5" width="839" height="207" rx="12" fill="#1a1b26" stroke="#2f3348"/>
-<text x="32" y="54" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#7aa2f7">HP printer part recognition</text>
+<text x="32" y="54" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#7aa2f7">Deep Part Interpreter</text>
 <text x="32" y="90" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#a9b1d6">Finds a printer part in a photo and returns its name</text>
 <text x="32" y="118" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#a9b1d6">and part number. Capstone with HP Printing Korea.</text>
 <text x="32" y="172" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#7f88b0"><tspan fill="#c0caf5">40</tspan> part classes<tspan>  ·  </tspan>YOLO11 / YOLO26<tspan>  ·  </tspan>FastAPI</text>
