@@ -33,19 +33,19 @@ profile:
 
 <p align="center">
   <a href="https://github.com/AnHyunJun-michael/sen1floods11-unet-sar">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=AnHyunJun-michael&repo=sen1floods11-unet-sar&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+    <img width="48%" src="./profile/pin-sen1floods11-unet-sar.svg" />
   </a>
   <a href="https://github.com/qisens/EasyMLOps-Gradio">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=qisens&repo=EasyMLOps-Gradio&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+    <img width="48%" src="./profile/pin-EasyMLOps-Gradio.svg" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/snj0x03/PV-DP-HPPK">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=snj0x03&repo=PV-DP-HPPK&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+    <img width="48%" src="./profile/pin-PV-DP-HPPK.svg" />
   </a>
   <a href="https://github.com/snj0x03/PV-ML-HPPK">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=snj0x03&repo=PV-ML-HPPK&theme=tokyonight&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" />
+    <img width="48%" src="./profile/pin-PV-ML-HPPK.svg" />
   </a>
 </p>
 
@@ -97,7 +97,7 @@ profile:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnHyunJun-michael&theme=tokyonight&show_icons=true&bg_color=1a1b26&hide_border=true&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6&count_private=true&card_width=495" width="48.5%" alt="GitHub Stats" />
+  <img src="./profile/stats.svg" width="48.5%" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=AnHyunJun-michael&theme=tokyonight&background=1A1B26&hide_border=true&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF" width="48.5%" alt="GitHub Streak" />
 </p>
 <details>
@@ -106,7 +106,7 @@ profile:
 <br />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnHyunJun-michael&theme=tokyonight&layout=compact&bg_color=1a1b26&border_color=414868&title_color=7aa2f7&text_color=a9b1d6&v=2" alt="Top Languages" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 </details>
