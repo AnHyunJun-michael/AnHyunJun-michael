@@ -12,7 +12,9 @@ I study how to keep industrial vision models accurate after deployment: find the
 
 <a href="https://github.com/snj0x03/PV-ML-HPPK"><img src="./cards/hp-parts.svg" width="100%" alt="HP printer part recognition: finds a printer part in a photo and returns its name and part number, across 40 part classes. Capstone with HP Printing Korea." /></a>
 
-I worked on the [data pipeline](https://github.com/snj0x03/PV-DP-HPPK) and [model training](https://github.com/snj0x03/PV-ML-HPPK).
+<a href="https://github.com/snj0x03/PV-DP-HPPK"><img src="./cards/hp-data.svg" width="49%" alt="Data pipeline repository: PV-DP-HPPK" /></a> <a href="https://github.com/snj0x03/PV-ML-HPPK"><img src="./cards/hp-model.svg" width="49%" alt="Model and web app repository: PV-ML-HPPK" /></a>
+
+I worked on the data pipeline and model training.
 
 <a href="https://github.com/AnHyunJun-michael/sen1floods11-unet-sar"><img src="./cards/flood-sar.svg" width="100%" alt="Flood segmentation from radar: U-Net marks flooded pixels in Sentinel-1 images. IoU 0.661 on the test set and 0.645 on an unseen flood in Bolivia, mean of 3 seeds. Practice project." /></a>
 
